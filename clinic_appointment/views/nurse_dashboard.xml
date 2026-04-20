@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <!-- Nurse Root Dashboard -->
+        <menuitem id="nurse_dashboard_root"
+                  name="Nurse Dashboard"
+                  sequence="5"
+                  groups="clinic_appointment.group_clinic_nurse"/>
+
+        <!-- Patient Records Menu -->
+        <menuitem id="nurse_patient_records_menu"
+                  name="Patient Records"
+                  parent="nurse_dashboard_root"
+                  action="action_clinic_appointment"
+                  sequence="10"
+                  groups="clinic_appointment.group_clinic_nurse"/>
+
+    </data>
+</odoo>

@@ -1,0 +1,8 @@
+<odoo>
+    <template id="clinic_backend_assets" name="Clinic Backend Theme Assets">
+        <!-- Load SCSS in backend -->
+        <t t-call-assets="web.assets_backend" t-js="false" t-css="true">
+            <link rel="stylesheet/scss" href="/clinic_appointment/static/src/scss/backend_theme.scss"/>
+        </t>
+    </template>
+</odoo>
